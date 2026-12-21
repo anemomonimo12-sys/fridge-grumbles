@@ -6,10 +6,19 @@ competition gate (UTF-8 text, 1 to 139 characters, not only white space).
 
 import os
 
-LINE = (
-    "2 a.m. inventory: one brave pickle, soup with a past, "
-    "your ex's hot sauce I won't bury, and you, pretending this is browsing."
+# Inventory beats, in the order the fridge recites them at 2 a.m.:
+# the survivor, the suspect, the keepsake it refuses to throw out,
+# and finally the intruder caught in its own light.
+BEATS = (
+    "2 a.m. audit: one lone brave pickle",
+    "soup with a past",
+    "your ex's hot sauce I still won't bury",
+    # Echo the "still" from the keepsake beat: neither of them has moved on,
+    # and the fridge knows the browsing story is a lie.
+    "and you, still calling this browsing",
 )
+
+LINE = "; ".join(BEATS) + "."
 
 
 def main() -> None:
